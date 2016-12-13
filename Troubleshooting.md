@@ -7,6 +7,7 @@ A known issue when people try to get their first program to run on Badgerboard i
 This error most likely is caused by choosing wrong board
 Double check if you have chosen "LilyPad Arduino USB" as your board
 **Tools -> Board -> LilyPad Arduino USB**
+[Pic 1](https://s30.postimg.org/69atdco75/Screen_Shot_2016_12_13_at_16_11_48.png)
 
 #### Issue 2
 
