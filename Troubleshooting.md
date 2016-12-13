@@ -1,4 +1,4 @@
-#### Issue 1 ('Serial1' was not declared in this scope)
+#### Issue 1
 A known issue when people try to get their first program to run on Badgerboard is they get a error that looks like:
     
     Documents\Arduino\libraries\badgerboard-master\src\badger.h:9:20: error: 
