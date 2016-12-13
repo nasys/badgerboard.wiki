@@ -1,3 +1,4 @@
+#### Issue 1
 A known issue when people try to get their first program to run on Badgerboard is they get a error that looks like:
     
     Documents\Arduino\libraries\badgerboard-master\src\badger.h:9:20: error: 
@@ -7,3 +8,24 @@ This error most likely is caused by choosing wrong board
 Double check if you have chosen "LilyPad Arduino USB" as your board
 **Tools -> Board -> LilyPad Arduino USB**
 
+#### Issue 2
+
+Another common mistake is that people paste the original **devEUI**, **appEUI** and **appKey** to their code
+but in Arduino code your **devEUI**, **appEUI** and **appKey** are represented by char array and should look similar to this example
+
+	const uint8_t devEUI[8] = {
+	0x11, 0x11, 0x22, 0x22,
+	0x33, 0x33, 0x44, 0x44
+	};
+
+	const uint8_t appKey[16] = {
+	0x11, 0x11, 0x11, 0x11,
+	0x11, 0x11, 0x22, 0x22,
+	0x22, 0x22, 0x22, 0x22,
+	0x33, 0x33, 0x33, 0x33
+	};
+
+	const uint8_t appEUI[8] = {
+	0x11, 0x22, 0x33, 0x44,
+	0x55, 0x66, 0x77, 0x88
+	};
