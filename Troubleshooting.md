@@ -10,8 +10,22 @@ Double check if you have chosen "LilyPad Arduino USB" as your board
 
 #### Issue 2
 
-Another common mistake is that people paste the original **devEUI**, **appEUI** and **appKey** to their code
-but in Arduino code your **devEUI**, **appEUI** and **appKey** are represented by char array and should look similar to this example
+Another common mistake is that people paste the original **devEUI**, **appEUI** and **appKey** to their code.
+
+
+	const uint8_t devEUI[8] = {
+	1111222233334444
+	};
+
+	const uint8_t appKey[16] = {
+	11111111111122222222222233333333
+	};
+
+	const uint8_t appEUI[8] = {
+	1122334455667788
+	};
+
+In Arduino code your **devEUI**, **appEUI** and **appKey** are represented by char array and should look similar to this example
 
 	const uint8_t devEUI[8] = {
 	0x11, 0x11, 0x22, 0x22,
